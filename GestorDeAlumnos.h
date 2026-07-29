@@ -15,10 +15,11 @@ public:
 
     bool AgregarAlumno(const string& nombre, float nota);
     void Seleccion();
-
+    void SeleccionParaPodio(string nombresPodio[], float notasPodio[]);
     int getTotalAlumnos() const;
     string getNombre(int indice) const;
     float getNota(int indice) const;
+    bool eliminarAlumno(int indice);
 };
 
 #endif // GESTORDEALUMNOS_H

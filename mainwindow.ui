@@ -7,11 +7,15 @@
     <x>0</x>
     <y>0</y>
     <width>1102</width>
-    <height>572</height>
+    <height>592</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="Recursos.qrc">
+    <normaloff>:/new/iconos/iconos/Logo.png</normaloff>:/new/iconos/iconos/Logo.png</iconset>
   </property>
   <property name="styleSheet">
    <string notr="true">/* Fondo general de la ventana */
@@ -133,7 +137,7 @@ QPushButton:pressed {
 
 /* Paneles de texto */
 QTextBrowser {
-    background-color: #11111b; /* Fondo estilo consola dentro de cada tarjeta */
+    background-color: #11111b;
     color: #a6e3a1; 
     border: 1px solid #363a4f;
     border-radius: 10px;
@@ -142,9 +146,7 @@ QTextBrowser {
     font-size: 16px;
 }
 
-textPanelPodio {
-padding: 15px
-}
+
 </string>
   </property>
   <widget class="QWidget" name="centralwidget">
@@ -195,7 +197,7 @@ padding: 15px
        <x>100</x>
        <y>120</y>
        <width>271</width>
-       <height>31</height>
+       <height>35</height>
       </rect>
      </property>
     </widget>
@@ -211,6 +213,16 @@ padding: 15px
      <property name="text">
       <string>REGISTRAR ALUMNO</string>
      </property>
+     <property name="icon">
+      <iconset resource="Recursos.qrc">
+       <normaloff>:/new/iconos/iconos/Agregar.svg</normaloff>:/new/iconos/iconos/Agregar.svg</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>18</width>
+       <height>18</height>
+      </size>
+     </property>
     </widget>
     <widget class="QDoubleSpinBox" name="doubleSpinBoxNota">
      <property name="geometry">
@@ -218,7 +230,7 @@ padding: 15px
        <x>380</x>
        <y>120</y>
        <width>111</width>
-       <height>31</height>
+       <height>35</height>
       </rect>
      </property>
     </widget>
@@ -242,7 +254,7 @@ padding: 15px
       <x>20</x>
       <y>280</y>
       <width>621</width>
-      <height>271</height>
+      <height>301</height>
      </rect>
     </property>
     <property name="frameShape">
@@ -277,6 +289,35 @@ padding: 15px
       <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
      </property>
     </widget>
+    <widget class="QPushButton" name="btnEliminarAlumno">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>407</x>
+       <y>259</y>
+       <width>191</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="text">
+      <string>ELIMINAR ALUMNO</string>
+     </property>
+     <property name="icon">
+      <iconset resource="Recursos.qrc">
+       <normaloff>:/new/iconos/iconos/Eliminar.svg</normaloff>:/new/iconos/iconos/Eliminar.svg</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>18</width>
+       <height>18</height>
+      </size>
+     </property>
+    </widget>
    </widget>
    <widget class="QFrame" name="framePodio">
     <property name="geometry">
@@ -304,6 +345,16 @@ padding: 15px
      </property>
      <property name="text">
       <string>CALCULAR PODIO</string>
+     </property>
+     <property name="icon">
+      <iconset resource="Recursos.qrc">
+       <normaloff>:/new/iconos/iconos/Calcular.svg</normaloff>:/new/iconos/iconos/Calcular.svg</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>18</width>
+       <height>18</height>
+      </size>
      </property>
     </widget>
     <widget class="QTextBrowser" name="textPanelPodio">
@@ -338,6 +389,8 @@ padding: 15px
    </widget>
   </widget>
  </widget>
- <resources/>
+ <resources>
+  <include location="Recursos.qrc"/>
+ </resources>
  <connections/>
 </ui>

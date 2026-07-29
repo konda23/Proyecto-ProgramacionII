@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/new/iconos">
+        <file>iconos/Agregar.svg</file>
+        <file>iconos/Calcular.svg</file>
+        <file>iconos/Eliminar.svg</file>
+        <file>iconos/Logo.png</file>
+    </qresource>
+</RCC>
